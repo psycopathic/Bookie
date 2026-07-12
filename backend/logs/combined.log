@@ -1,0 +1,48 @@
+2026-07-11 16:53:40 [[32MINFO[39M]: Server is running on port 5000
+2026-07-11 16:53:58 [[32MINFO[39M]: Server is running on port 5000
+2026-07-11 16:58:38 [[32MINFO[39M]: Server is running on port 5000
+2026-07-11 17:05:41 [[32MINFO[39M]: Server is running on port 5000
+2026-07-11 17:12:59 [[32MINFO[39M]: Server is running on port 5000
+2026-07-11 17:13:35 [[32MINFO[39M]: Server is running on port 5000
+2026-07-11 17:13:50 [[32MINFO[39M]: Server is running on port 5000
+2026-07-11 17:17:28 [[32MINFO[39M]: Server is running on port 5000
+2026-07-11 17:17:45 [[34MDEBUG[39M]: Preparing welcome response
+2026-07-11 17:17:45 [[32MINFO[39M]: GET / 200 5ms
+2026-07-11 17:17:45 [[31MERROR[39M]: GET /favicon.ico 404 Route not found: GET /favicon.ico
+2026-07-11 17:17:45 [[32MINFO[39M]: GET /favicon.ico 404 3ms
+2026-07-11 17:17:59 [[31MERROR[39M]: Error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+    at /home/psycopathic/Code/Bookie/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async PrismaPgAdapter.performIO (file:///home/psycopathic/Code/Bookie/backend/node_modules/@prisma/adapter-pg/dist/index.mjs:618:22)
+    at async PrismaPgAdapter.queryRaw (file:///home/psycopathic/Code/Bookie/backend/node_modules/@prisma/adapter-pg/dist/index.mjs:568:30)
+    at async e.interpretNode (/home/psycopathic/Code/Bookie/backend/node_modules/@prisma/client-engine-runtime/src/interpreter/query-interpreter.ts:186:26)
+    at async e.run (/home/psycopathic/Code/Bookie/backend/node_modules/@prisma/client-engine-runtime/src/interpreter/query-interpreter.ts:94:23)
+    at async e.execute (/home/psycopathic/Code/Bookie/backend/node_modules/@prisma/client/src/runtime/core/engines/client/LocalExecutor.ts:81:12)
+    at async jt.request (/home/psycopathic/Code/Bookie/backend/node_modules/@prisma/client/src/runtime/core/engines/client/ClientEngine.ts:504:22)
+    at async Object.singleLoader (/home/psycopathic/Code/Bookie/backend/node_modules/@prisma/client/src/runtime/RequestHandler.ts:112:26)
+    at async zr.request (/home/psycopathic/Code/Bookie/backend/node_modules/@prisma/client/src/runtime/RequestHandler.ts:149:14)
+2026-07-11 17:17:59 [[31MERROR[39M]: GET /health 503 Database health check failed
+2026-07-11 17:17:59 [[32MINFO[39M]: GET /health 503 126ms
+2026-07-11 17:17:59 [[31MERROR[39M]: GET /favicon.ico 404 Route not found: GET /favicon.ico
+2026-07-11 17:17:59 [[32MINFO[39M]: GET /favicon.ico 404 2ms
+2026-07-11 19:41:01 [[32MINFO[39M]: Server is running on port 5000
+2026-07-11 19:41:09 [[31MERROR[39M]: Error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+    at /home/psycopathic/Code/Bookie/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async PrismaPgAdapter.performIO (file:///home/psycopathic/Code/Bookie/backend/node_modules/@prisma/adapter-pg/dist/index.mjs:618:22)
+    at async PrismaPgAdapter.queryRaw (file:///home/psycopathic/Code/Bookie/backend/node_modules/@prisma/adapter-pg/dist/index.mjs:568:30)
+    at async e.interpretNode (/home/psycopathic/Code/Bookie/backend/node_modules/@prisma/client-engine-runtime/src/interpreter/query-interpreter.ts:186:26)
+    at async e.run (/home/psycopathic/Code/Bookie/backend/node_modules/@prisma/client-engine-runtime/src/interpreter/query-interpreter.ts:94:23)
+    at async e.execute (/home/psycopathic/Code/Bookie/backend/node_modules/@prisma/client/src/runtime/core/engines/client/LocalExecutor.ts:81:12)
+    at async jt.request (/home/psycopathic/Code/Bookie/backend/node_modules/@prisma/client/src/runtime/core/engines/client/ClientEngine.ts:504:22)
+    at async Object.singleLoader (/home/psycopathic/Code/Bookie/backend/node_modules/@prisma/client/src/runtime/RequestHandler.ts:112:26)
+    at async zr.request (/home/psycopathic/Code/Bookie/backend/node_modules/@prisma/client/src/runtime/RequestHandler.ts:149:14)
+2026-07-11 19:41:09 [[31MERROR[39M]: GET /health 503 Database health check failed
+2026-07-11 19:41:09 [[32MINFO[39M]: GET /health 503 101ms
+2026-07-11 19:41:09 [[31MERROR[39M]: GET /favicon.ico 404 Route not found: GET /favicon.ico
+2026-07-11 19:41:09 [[32MINFO[39M]: GET /favicon.ico 404 3ms
+2026-07-11 19:46:01 [[32MINFO[39M]: Server is running on port 5000
+2026-07-11 19:46:08 [[34MDEBUG[39M]: Database health check succeeded
+2026-07-11 19:46:08 [[32MINFO[39M]: GET /health 200 80ms
+2026-07-11 19:46:08 [[31MERROR[39M]: GET /favicon.ico 404 Route not found: GET /favicon.ico
+2026-07-11 19:46:08 [[32MINFO[39M]: GET /favicon.ico 404 3ms
