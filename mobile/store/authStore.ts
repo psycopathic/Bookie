@@ -27,8 +27,10 @@ type AuthStore = {
 };
 
 type AuthResponse = {
-  user: AuthUser;
-  token: string;
+  data?: {
+    user?: AuthUser;
+    token?: string;
+  };
   message?: string;
 };
 
@@ -45,7 +47,13 @@ export const useAuthStore = create<AuthStore>((set) => ({
     set({ isLoading: true });
 
     try {
-      const response = await fetch(`${API_URL}/auth/register`, {
+      const url = `${API_URL}/auth/register`;
+      console.log('[Auth] POST', url);
+
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 10000);
+
+      const response = await fetch(url, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -55,23 +63,33 @@ export const useAuthStore = create<AuthStore>((set) => ({
           email,
           password,
         }),
+        signal: controller.signal,
       });
 
+      clearTimeout(timeoutId);
       const data: AuthResponse = await response.json();
 
       if (!response.ok) {
         throw new Error(data.message || 'Something went wrong');
       }
 
+      const user = data.data?.user;
+      const token = data.data?.token;
+
+      if (!user || !token) {
+        throw new Error('Invalid authentication response');
+      }
+
       await AsyncStorage.multiSet([
-        ['user', JSON.stringify(data.user)],
-        ['token', data.token],
+        ['user', JSON.stringify(user)],
+        ['token', token],
       ]);
 
-      set({ token: data.token, user: data.user, isLoading: false });
+      set({ token, user, isLoading: false });
 
       return { success: true };
     } catch (error) {
+      console.error('[Auth] Register failed:', error);
       set({ isLoading: false });
       return { success: false, error: getErrorMessage(error) };
     }
@@ -81,7 +99,13 @@ export const useAuthStore = create<AuthStore>((set) => ({
     set({ isLoading: true });
 
     try {
-      const response = await fetch(`${API_URL}/auth/login`, {
+      const url = `${API_URL}/auth/login`;
+      console.log('[Auth] POST', url);
+
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 10000);
+
+      const response = await fetch(url, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -90,23 +114,33 @@ export const useAuthStore = create<AuthStore>((set) => ({
           email,
           password,
         }),
+        signal: controller.signal,
       });
 
+      clearTimeout(timeoutId);
       const data: AuthResponse = await response.json();
 
       if (!response.ok) {
         throw new Error(data.message || 'Something went wrong');
       }
 
+      const user = data.data?.user;
+      const token = data.data?.token;
+
+      if (!user || !token) {
+        throw new Error('Invalid authentication response');
+      }
+
       await AsyncStorage.multiSet([
-        ['user', JSON.stringify(data.user)],
-        ['token', data.token],
+        ['user', JSON.stringify(user)],
+        ['token', token],
       ]);
 
-      set({ token: data.token, user: data.user, isLoading: false });
+      set({ token, user, isLoading: false });
 
       return { success: true };
     } catch (error) {
+      console.error('[Auth] Login failed:', error);
       set({ isLoading: false });
       return { success: false, error: getErrorMessage(error) };
     }

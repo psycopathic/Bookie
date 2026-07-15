@@ -46,3 +46,35 @@
 2026-07-11 19:46:08 [[32MINFO[39M]: GET /health 200 80ms
 2026-07-11 19:46:08 [[31MERROR[39M]: GET /favicon.ico 404 Route not found: GET /favicon.ico
 2026-07-11 19:46:08 [[32MINFO[39M]: GET /favicon.ico 404 3ms
+2026-07-16 01:28:33 [[32MINFO[39M]: Server is running on port 5000
+2026-07-16 01:32:45 [[32MINFO[39M]: Server is running on port 5000
+2026-07-16 01:32:51 [[32MINFO[39M]: Server is running on port 5000
+2026-07-16 01:41:13 [[31MERROR[39M]: GET /api/health 404 Route not found: GET /api/health
+2026-07-16 01:41:13 [[32MINFO[39M]: GET /api/health 404 15ms
+2026-07-16 01:41:17 [[34MDEBUG[39M]: Database health check succeeded
+2026-07-16 01:41:17 [[32MINFO[39M]: GET /health 200 196ms
+2026-07-16 01:41:30 [[32MINFO[39M]: User registered: cmrmimwjr0000uks67n8hkej2
+2026-07-16 01:41:30 [[32MINFO[39M]: POST /api/auth/register 201 287ms
+2026-07-16 01:42:04 [[32MINFO[39M]: User logged in: cmrmimwjr0000uks67n8hkej2
+2026-07-16 01:42:04 [[32MINFO[39M]: POST /api/auth/login 200 196ms
+2026-07-16 01:45:03 [[32MINFO[39M]: Server is running on http://0.0.0.0:5000
+2026-07-16 01:45:03 [[32MINFO[39M]: Health check: http://localhost:5000/health
+2026-07-16 01:45:03 [[32MINFO[39M]: Android emulator use: http://10.0.2.2:5000/api
+2026-07-16 01:45:34 [[34MDEBUG[39M]: Database health check succeeded
+2026-07-16 01:45:34 [[32MINFO[39M]: GET /health 200 214ms
+2026-07-16 02:00:35 [[32MINFO[39M]: Server is running on http://0.0.0.0:5000
+2026-07-16 02:00:35 [[32MINFO[39M]: Health check: http://localhost:5000/health
+2026-07-16 02:00:35 [[32MINFO[39M]: Android emulator use: http://10.0.2.2:5000/api
+2026-07-16 02:00:56 [[32MINFO[39M]: User registered: cmrmjbwd3000091s6leg0zspz
+2026-07-16 02:00:56 [[32MINFO[39M]: POST /api/auth/register 201 390ms
+2026-07-16 02:01:42 [[34MDEBUG[39M]: Database health check succeeded
+2026-07-16 02:01:42 [[32MINFO[39M]: GET /health 200 32ms
+2026-07-16 02:02:28 [[31MERROR[39M]: POST /api/auth/register 400 Username already exists
+2026-07-16 02:02:28 [[32MINFO[39M]: POST /api/auth/register 400 20ms
+2026-07-16 02:02:43 [[32MINFO[39M]: User logged in: cmrmjbwd3000091s6leg0zspz
+2026-07-16 02:02:43 [[32MINFO[39M]: POST /api/auth/login 200 175ms
+2026-07-16 02:02:44 [[32MINFO[39M]: GET /api/books?page=1&limit=2 200 52ms
+2026-07-16 02:02:44 [[32MINFO[39M]: GET /api/books?page=2&limit=2 200 12ms
+2026-07-16 02:04:32 [[34MDEBUG[39M]: Database health check succeeded
+2026-07-16 02:04:32 [[32MINFO[39M]: GET /health 304 14ms
+2026-07-16 02:05:37 [[32MINFO[39M]: GET /api/books/user 200 51ms
