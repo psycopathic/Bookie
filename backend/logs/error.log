@@ -26,3 +26,5 @@
 2026-07-11 19:41:09 [[31MERROR[39M]: GET /health 503 Database health check failed
 2026-07-11 19:41:09 [[31MERROR[39M]: GET /favicon.ico 404 Route not found: GET /favicon.ico
 2026-07-11 19:46:08 [[31MERROR[39M]: GET /favicon.ico 404 Route not found: GET /favicon.ico
+2026-07-16 01:41:13 [[31MERROR[39M]: GET /api/health 404 Route not found: GET /api/health
+2026-07-16 02:02:28 [[31MERROR[39M]: POST /api/auth/register 400 Username already exists

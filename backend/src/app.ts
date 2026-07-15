@@ -17,7 +17,7 @@ app.use(express.json());
 app.use(requestLogger);
 
 app.use(appRoutes);
-app.use("/api/users", userRoutes);
+app.use("/api/auth", userRoutes);
 app.use("/api/books", bookRoutes);
 
 app.use((req, res, next) => {
